@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="variables.css"> 
+
+    <link rel="stylesheet" href="style.css"> 
+    <title>Grade — Оцінка викладачів</title>
+</head>
+<body>
+<header class="site-header" role="banner">
+    <a class="logo" href="index.html">Grade</a>
+    <nav class="main-nav">
+        <ul>
+            <li><a href="search.html">Пошук викладача</a></li>
+            <li><a href="profile.html">Профіль</a></li>
+            <li><a href="#work">Розклад</a></li>
+            <li><a href="#FormVid">Оцінити</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <section class="hero">
+        <p class="hero-eyebrow">Оцінка викладача</p>
+        <h1>Оцініть роботу викладачів</h1>
+        <p class="hero-text">Готові залишити відгук та обрати кращого викладача?</p>
+        <a class="button" href="#Chose">Обрати</a>
+    </section>
+
+   
+<section>
+    <div class="teachers"> 
+			<article class="card"> 
+				<img class="teachers-img" src="1.jpg" alt="Викладач 1"> 
+					<h2 class="teachers-title">Тюлень Т.Т , ЕІТ, 5.0</h2> 
+				</article> 
+                <article class="card"> 
+				<img class="teachers-img" src="2.jpg" alt="Викладач 2"> 
+					<h2 class="teachers-title">Леопард М.Д , ЕІТ, 4.5</h2> 
+				</article> 
+                <article class="card"> 
+				<img class="teachers-img" src="3.jpg" alt="Викладач 3"> 
+					<h2 class="teachers-title">Пингвин А.О , ЕІТ , 3.5</h2> 
+				</article> 
+            </div>
+</section>
+
+    <section class="praw">
+        <a class="button" href="#ruleM">Правила модерації</a>
+    </section>
+
+    <section class="FormVid">
+        <a class="button" href="#FormVid">Форма відгуку</a>
+    </section>
+
+
+    <section class="teacher-work" id="work">
+        <h2>Робочий час викладача</h2>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>День тижня</th>
+                    <th>Початок роботи</th>
+                    <th>Кінець роботи</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Понеділок</td>
+                    <td>9:30</td>
+                    <td>18:00</td>
+                </tr>
+                <tr>
+                    <td>Вівторок</td>
+                    <td>8:00</td>
+                    <td>18:00</td>
+                </tr>
+                <tr>
+                    <td>Середа</td>
+                    <td>11:25</td>
+                    <td>16:15</td>
+                </tr>
+                <tr>
+                    <td>Четвер</td>
+                    <td>11:25</td>
+                    <td>12:45</td>
+                </tr>
+                <tr>
+                    <td>П'ятниця</td>
+                    <td>9:30</td>
+                    <td>16:15</td>
+                </tr>
+
+            </tbody>
+        </table>
+    </section>
+
+
+    <form class="order-form" action="#" method="post">
+        <p>
+            <label for="name">Ім'я викладача</label>
+            <input type="text" id="name" name="name" placeholder="Ім'я викладача" required>
+        </p>
+        <p>
+            <label for="teacher-delivery">Кафедра</label>
+            <input type="text" id="teacher-delivery" name="teacher-delivery" placeholder="Кафедра" required>
+        </p>
+        <p>
+            <label for="teacher-phone">Номер телефону</label>
+            <input type="text" id="teacher-phone" name="teacher-phone" placeholder="Номер телефону" required>
+        </p>
+        <p>
+            <label for="teacher-rating">Рейтинг</label>
+            <select id="teacher-rating" name="teacher-rating">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+        </p>
+        <p>
+            <label for="teacher-comment">Коментар</label>
+            <textarea id="teacher-comment" name="teacher-comment" placeholder="Коментар" required></textarea>
+        </p>
+        <button type="submit">Оцінка</button>
+    </form>
+</main>
+
+<footer>
+    <p>©Grade 2026.</p>
+    <a class="button" href="#rule">Правила</a>
+    <a class="button" href="#contact">Контакти</a>
+    <a class="button" href="#social">Соцмережі</a>
+</footer>

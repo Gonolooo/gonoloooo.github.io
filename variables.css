@@ -1,0 +1,28 @@
+:root {
+  /* Кольори */
+  --bg-block: #EFE7E0;
+  --color-text: #000000;       /* Заголовки, основний текст, підвал */
+  --color-secondary: #4B6B94;  /* Другорядний текст */
+  --color-accent: #2E7D32;     /* Акцент */
+  --color-accent-hover: #246327;
+  --color-on-accent: #FFF8F3 ;
+
+  /*  Гарнітури  */
+  --font-heading: 'Lora', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --fs-48: 48px;               
+  --fs-32: 32px;              
+  --fs-24: 24px;             
+  --fs-18: 18px;             
+  --fs-16: 16px;             
+  --fs-13: 13px;               
+
+  /*  Відступ  */
+  --space: 8px;              
+        
+  /* Контейнер */
+  --container-max: 1400px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --transition: 0.2s ease;
+}
